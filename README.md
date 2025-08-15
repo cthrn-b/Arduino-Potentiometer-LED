@@ -34,7 +34,6 @@ Arduino-Potentiometer-LED/
 
 ## License
 This project is licensed under the **MIT License** – free to use and modify.  
-See the [LICENSE](LICENSE) file for details.
 
 ---
 
